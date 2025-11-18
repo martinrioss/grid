@@ -42,7 +42,6 @@
   background-color: #B87C4C;
   font-family: "Roboto";
   padding: 20px;
-  margin-top: auto; 
 }
 .footer-logo {
   width: 150px;
@@ -82,16 +81,26 @@
   text-align: center;
   margin-top: 30px;
 }
+.main-form{
+  height: 87.5vh;
+}
 .formulario{
   font-family: "Roboto";
-  background-color:#C4A484 ;
-  border-radius: 20px;
-  height: 500px;
-  margin: 70px;
+  width: 50%;
+}
+.formulario form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70%;
 }
 .inputs{
-  width: 60%;
+  width: 50%;
   margin: 10px;
+}
+.inputs input{
+  border-radius: 10px;
 }
 .input-consulta{
   height: 70px;
@@ -101,11 +110,33 @@
   border-radius: 20px;
   width: 90px;
 }
+.ubicacion{
+  background-color: #C4A484;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.mapa{
+  margin: 30px;
+  width: 80%;
+  height: 70%;
+  border-radius: 20px;
+  border: solid black 1px;
+}
 
-@media (max-width: 768px) {  
-  .footer iframe {
+@media (max-width:1440px){
+  .main-form{
+    height: 79vh;
+  }
+}
+@media (max-width:768px){
+  .formulario, .ubicacion{
     width: 100%;
-    height: 150px;
+  }
+  .tarjeta{
+    margin-top: 15px;
+    margin-bottom: 15px;
   }
 }
 @media (max-width: 425px){
